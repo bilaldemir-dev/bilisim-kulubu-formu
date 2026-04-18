@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body bgcolor="#F5F5F5" text="#333333">
+
+    <table align="center" bgcolor="#FFFFFF" cellpadding="20">
+        <tr>
+            <td>
+                
+            <h2>Erzincan Binali Yıldırım Üniversitesi Bilişim Kulübü Başvurusu</h2>
+            <p>Kulübümüze katılmak için lütfen aşağıdaki formu doldurunuz.</p>
+            <hr size="1" width="80%" color="#CCCCCC">
+
+            <form>
+                <fieldset>
+                    <legend>Ögrenci Bilgileri</legend>
+
+                    <label for="adısoyadi">Adı-Soyadı:</label>
+                    <input type="text" id="ad-soyad" required><br><br>
+
+                    <label for="e-posta">e-posta</label>
+                    <input type="email" id="e-posta" required><br><br>
+
+                    <label for="seciniz"> bölümü seciniz</label>
+                    <select name="seciniz" id=" seciniz">
+                        <option value="3">seciniz</option>
+                        <option value="0">bilgisayar Programcılığı</option>
+                        <option value="1"> elektrik</option>
+                        <option value="2"> sosyal hizmet</option>
+                        </select>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>ilgi alanlar</legend>
+                        <label for="ilgili alanlar"> En cok ilgilindiğiniz alan</label>
+                        <select name="ilgili alanlar" id="ilgili alanlar">
+                            <option value="0">Veritabanı</option>
+                            <option value="0">web geliştirme</option>
+                            <option value="0">CSS</option>
+                            <option value="0">C Programlama</option>
+                        </select><br><br>
+                        
+                        <label for="dil">Şu An Öğrenmekte Olduğunuz Dil/Teknoloji:</label>
+                        <input list="diller" id="dil" name="dil" placeholder="Örn: C">
+                        <datalist id="diller">
+                            <option value="C">
+                            <option value="HTML5">
+                            <option value="CSS3">
+                            <option value="SQL">
+                        </datalist><br><br>
+
+                        <label>Kulüpte Hangi Çalışma Grubuna Katılmak İstersiniz?</label><br>
+                        <input type="radio" name="grup" id="proje" value="proje">
+                        <label for="proje">Proje Geliştirme Grubu</label><br>
+                        
+                        <input type="radio" name="grup" id="siber" value="siber">
+                        <label for="siber">Siber Güvenlik Araştırma Grubu</label><br><br>
+                        
+                        <label for="sertifika">Eklemek İstediğiniz Sertifika :</label>
+                        <input type="file" id="sertifika" name="sertifika"><br><br>
+                    </fieldset>
+                    <br>
+
+                    <input type="checkbox" name="onay" id="onay" required>
+                    <label for="onay">Kulüp kurallarını okudum ve kabul ediyorum.</label><br><br>
+
+                    <center>
+                        <button type="submit" aling="center">Başvurumu Gönder</button>
+                        <input type="reset" value="Temizle">
+                    </center>
+
+                </form>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
